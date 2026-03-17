@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+ background:#0b0f19;
+ color:white;
+ font-family: Arial, Helvetica, sans-serif;
+}
+
+.header{
+color:white;
+padding:20px;
+}
+
+.header-top{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.index-title{
+font-size:18px;
+font-weight:600;
+}
+
+.price-section{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.price{
+font-size:32px;
+font-weight:700;
+}
+
+.change{
+font-size:14px;
+font-weight:600;
+}
+
+.meta{
+color:#9ca3af;
+font-size:12px;
+margin-top:4px;
+}
+
+.range-buttons{
+display:flex;
+gap:15px;
+margin-top:10px;
+}
+
+.range{
+background:none;
+border:none;
+color:#d1d5db;
+cursor:pointer;
+font-size:13px;
+}
+
+.range.active{
+color:white;
+font-weight:600;
+border-bottom:2px solid white;
+}
+
+.range:hover{
+color:white;
+}
+
+.divider{
+height:1px;
+background:#374151;
+margin-top:15px;
+}
